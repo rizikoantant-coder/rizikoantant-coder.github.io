@@ -62,9 +62,10 @@ section { padding: 56px 0; }
 .sub { color: var(--muted); margin: 10px 0 0; max-width: 680px; }
 
 /* Ekran görüntüleri */
-.shots { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; padding: 24px 2px 12px; margin-top: 4px; }
+.shots { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; padding: 24px 2px 12px; margin-top: 4px; }
 .shots figure { margin: 0; min-width: 0; }
-.shots img { width: 100%; height: auto; aspect-ratio: 9 / 13; object-fit: cover; object-position: top; border-radius: 20px; border: 5px solid #14102a; display: block; background: #14102a; box-sizing: border-box; }
+.shots .ph { position: relative; padding: 7px; border-radius: 26px; background: #14102a; box-shadow: 0 14px 30px rgba(30, 27, 75, .25); }
+.shots img { width: 100%; height: auto; aspect-ratio: 1 / 2; border-radius: 20px; display: block; background: #14102a; }
 .shots figcaption { font-size: 14px; font-weight: 700; text-align: center; margin-top: 8px; color: var(--muted); }
 
 /* Ücret */
@@ -92,7 +93,7 @@ footer .row { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center
   .grid { grid-template-columns: 1fr 1fr; }
   .price { grid-template-columns: 1fr; }
   .shots { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
-  .shots figure { flex: 0 0 46%; scroll-snap-align: start; }
+  .shots figure { flex: 0 0 62%; scroll-snap-align: center; }
 }
 @media (max-width: 520px) {
   .grid { grid-template-columns: 1fr; }
@@ -116,7 +117,7 @@ footer .row { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center
       </a>
       <p class="cta-note">Android 7 ve üstü · Ücretsiz indir</p>
     </div>
-    <div class="phone"><img src="img/01-ana-sayfa.webp" alt="RusçApp ana sayfa: bugünkü ders, seri ve günlük plan" width="540" height="1080"></div>
+    <div class="phone"><img src="img/01-ana-sayfa.webp" alt="RusçApp ana sayfa: bugünkü ders, seri ve günlük plan" width="1080" height="2160"></div>
   </div>
 </header>
 
@@ -140,11 +141,11 @@ footer .row { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center
   <div class="wrap">
     <h2>Uygulamadan görüntüler</h2>
     <div class="shots" tabindex="0" aria-label="Ekran görüntüleri, yana kaydır">
-      <figure><img src="img/03-konu-anlatimi.webp" alt="Tablolu Türkçe konu anlatımı" loading="lazy" width="540" height="1080"><figcaption>Net konu anlatımı</figcaption></figure>
-      <figure><img src="img/15-sesli-rol-yapma.webp" alt="Kafede sipariş rol yapma senaryosu" loading="lazy" width="540" height="1080"><figcaption>Sesli rol yapma</figcaption></figure>
-      <figure><img src="img/09-kisa-hikaye.webp" alt="Dokununca çevrilen kısa hikâye" loading="lazy" width="540" height="1080"><figcaption>Sesli hikâyeler</figcaption></figure>
-      <figure><img src="img/18-gunluk-plan.webp" alt="Günlük plan kartı" loading="lazy" width="540" height="1080"><figcaption>Günlük plan</figcaption></figure>
-      <figure><img src="img/07-turizmde-rusca.webp" alt="Turizmde Rusça ders listesi" loading="lazy" width="540" height="1080"><figcaption>Turizmde Rusça</figcaption></figure>
+      <figure><div class="ph"><img src="img/03-konu-anlatimi.webp" alt="Tablolu Türkçe konu anlatımı" loading="lazy" decoding="async" width="1080" height="2160"></div><figcaption>Net konu anlatımı</figcaption></figure>
+      <figure><div class="ph"><img src="img/15-sesli-rol-yapma.webp" alt="Kafede sipariş rol yapma senaryosu" loading="lazy" decoding="async" width="1080" height="2160"></div><figcaption>Sesli rol yapma</figcaption></figure>
+      <figure><div class="ph"><img src="img/09-kisa-hikaye.webp" alt="Dokununca çevrilen kısa hikâye" loading="lazy" decoding="async" width="1080" height="2160"></div><figcaption>Sesli hikâyeler</figcaption></figure>
+      <figure><div class="ph"><img src="img/18-gunluk-plan.webp" alt="Günlük plan kartı" loading="lazy" decoding="async" width="1080" height="2160"></div><figcaption>Günlük plan</figcaption></figure>
+      <figure><div class="ph"><img src="img/07-turizmde-rusca.webp" alt="Turizmde Rusça ders listesi" loading="lazy" decoding="async" width="1080" height="2160"></div><figcaption>Turizmde Rusça</figcaption></figure>
     </div>
   </div>
 </section>
