@@ -62,9 +62,9 @@ section { padding: 56px 0; }
 .sub { color: var(--muted); margin: 10px 0 0; max-width: 680px; }
 
 /* Ekran görüntüleri */
-.shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 24px 2px 12px; margin-top: 4px; }
-.shots figure { margin: 0; flex: 0 0 220px; scroll-snap-align: start; }
-.shots img { width: 220px; aspect-ratio: 1 / 2; border-radius: 22px; border: 6px solid #14102a; display: block; background: #14102a; }
+.shots { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; padding: 24px 2px 12px; margin-top: 4px; }
+.shots figure { margin: 0; min-width: 0; }
+.shots img { width: 100%; height: auto; aspect-ratio: 9 / 13; object-fit: cover; object-position: top; border-radius: 20px; border: 5px solid #14102a; display: block; background: #14102a; box-sizing: border-box; }
 .shots figcaption { font-size: 14px; font-weight: 700; text-align: center; margin-top: 8px; color: var(--muted); }
 
 /* Ücret */
@@ -91,12 +91,13 @@ footer .row { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center
   .cta-note { margin-bottom: 28px; }
   .grid { grid-template-columns: 1fr 1fr; }
   .price { grid-template-columns: 1fr; }
+  .shots { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .shots figure { flex: 0 0 46%; scroll-snap-align: start; }
 }
 @media (max-width: 520px) {
   .grid { grid-template-columns: 1fr; }
   section { padding: 40px 0; }
-  .shots figure { flex-basis: 180px; }
-  .shots img { width: 180px; }
+
 }
 </style>
 </head>
