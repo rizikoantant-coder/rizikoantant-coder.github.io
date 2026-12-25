@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RusçApp: Rusçayı Türkçe öğren</title>
-<meta name="description" content="Türkçe anlatımlı Rusça kursu: alfabeden C2'ye 182 ders, sesli örnekler, hikâyeler, konuşma pratiği. Hesap yok, reklam yok, abonelik yok.">
+<meta name="description" content="Türkçe anlatımlı Rusça kursu: alfabeden C2'ye 182 ders, sesli hikâyeler, konuşma pratiği ve 10 mesleki modül. Hesap yok, reklam yok, abonelik yok.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="RusçApp: Rusçayı Türkçe öğren">
 <meta property="og:description" content="Alfabeden C2'ye 182 ders, sesli örnekler, hikâyeler ve konuşma pratiği. Abonelik yok.">
@@ -68,6 +68,27 @@ section { padding: 56px 0; }
 .shots img { width: 100%; height: auto; aspect-ratio: 1 / 2; border-radius: 20px; display: block; background: #14102a; }
 .shots figcaption { font-size: 14px; font-weight: 700; text-align: center; margin-top: 8px; color: var(--muted); }
 
+/* Sesler */
+.voices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 28px; }
+.v { display: flex; align-items: center; gap: 16px; width: 100%; text-align: left; font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 14px 16px; cursor: pointer; }
+.v .pl { flex: 0 0 48px; height: 48px; border-radius: 50%; background: #6d28d9; display: grid; place-items: center; }
+.v .pl svg { width: 20px; height: 20px; fill: #fff; }
+.v .pl .b { display: none; }
+.v.on { border-color: var(--brand); }
+.v.on .pl .a { display: none; }
+.v.on .pl .b { display: block; }
+.v b { display: block; font-weight: 700; font-size: 18px; line-height: 1.3; }
+.v small { color: var(--muted); font-size: 15px; }
+.v:focus-visible, .cta:focus-visible, summary:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+
+/* Mesleki modüller */
+.mods { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin: 28px 0 0; padding: 0; list-style: none; }
+.mods li { background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+.mods img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.mods div { padding: 12px 14px 14px; }
+.mods h3 { font-size: 17px; font-weight: 900; }
+.mods p { margin: 4px 0 0; color: var(--muted); font-size: 14.5px; line-height: 1.4; }
+
 /* Ücret */
 .price { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 28px; }
 .p { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 22px; }
@@ -91,7 +112,8 @@ footer .row { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center
   .hero .phone { width: min(280px, 80%); max-height: 420px; }
   .cta-note { margin-bottom: 28px; }
   .grid { grid-template-columns: 1fr 1fr; }
-  .price { grid-template-columns: 1fr; }
+  .price, .voices { grid-template-columns: 1fr; }
+  .mods { grid-template-columns: 1fr 1fr; }
   .shots { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
   .shots figure { flex: 0 0 62%; scroll-snap-align: center; }
 }
@@ -127,11 +149,11 @@ footer .row { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center
     <h2>Her seviyede, Türkçe anlatımla</h2>
     <p class="sub">Çoğu uygulama A2'de biter. RusçApp okuma, dinleme ve konuşmayla C2'ye kadar devam eder.</p>
     <div class="grid">
-      <div class="f"><div class="ic">📚</div><h3>A1'den C2'ye 182 ders</h3><p>Kiril alfabesi, hâller, fiil görünüşü, hareket fiilleri, ortaçlar; ileri seviyede basın dili ve Puşkin okuması.</p></div>
-      <div class="f"><div class="ic">🔊</div><h3>Binlerce kayıtlı ses</h3><p>Ders cümlelerinin hepsi vurgu işaretli ve sesli; internet olmadan da dinlenir.</p></div>
-      <div class="f"><div class="ic">🇹🇷</div><h3>Türklere özel</h3><p>Türklerin en sık yaptığı hatalar, yalancı eşler ve Türkçe düşünürken düşülen tuzaklar.</p></div>
-      <div class="f"><div class="ic">🎤</div><h3>Konuşma pratiği</h3><p>Cümleyi sesli söyle, uygulama sözcük sözcük kontrol etsin. 30'dan fazla sesli rol yapma senaryosu.</p></div>
-      <div class="f"><div class="ic">📖</div><h3>Sesli hikâyeler</h3><p>100'den fazla seviyeli hikâye ve okuma metni. Bilmediğin kelimeye dokun, anlamını gör, kartına ekle.</p></div>
+      <div class="f"><div class="ic">📚</div><h3>A1'den C2'ye 182 ders</h3><p>Kiril alfabesi, hâller, fiil görünüşü, hareket fiilleri, ortaçlar; ileri seviyede basın dili ve Puşkin okuması. Dersler çizimli, sayfa sayfa ilerler.</p></div>
+      <div class="f"><div class="ic">🔊</div><h3>19.000'den fazla kayıtlı ses</h3><p>Harflerden hikâyelere kadar kadın ve erkek sesiyle. Ders cümleleri vurgu işaretli; internet olmadan da dinlenir.</p></div>
+      <div class="f"><div class="ic">🇹🇷</div><h3>Türklere özel</h3><p>Türklerin en sık yaptığı hatalar, yalancı eşler ve kurala uymayan kelimeler için ayrı bir İstisnalar bölümü.</p></div>
+      <div class="f"><div class="ic">🎤</div><h3>Konuşma pratiği</h3><p>Cümleyi sesli söyle, uygulama sözcük sözcük kontrol etsin. Kafeden iş pazarlığına 30'dan fazla sesli rol yapma senaryosu.</p></div>
+      <div class="f"><div class="ic">📖</div><h3>Sesli hikâyeler</h3><p>100'den fazla seviyeli, kapaklı hikâye ve okuma metni; Çehov uyarlamaları da var. Bilmediğin kelimeye dokun, anlamını gör, kartına ekle.</p></div>
       <div class="f"><div class="ic">🔁</div><h3>Akıllı tekrar</h3><p>Unutmak üzere olduğun kelimeler tam zamanında karşına çıkar; sana göre küçük bir günlük plan.</p></div>
     </div>
   </div>
@@ -141,12 +163,44 @@ footer .row { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center
   <div class="wrap">
     <h2>Uygulamadan görüntüler</h2>
     <div class="shots" tabindex="0" aria-label="Ekran görüntüleri, yana kaydır">
-      <figure><div class="ph"><img src="img/03-konu-anlatimi.webp" alt="Tablolu Türkçe konu anlatımı" loading="lazy" decoding="async" width="1080" height="2160"></div><figcaption>Net konu anlatımı</figcaption></figure>
+      <figure><div class="ph"><img src="img/21-resimli-ders.webp" alt="Markette alışveriş çizimiyle açılan A1 dersi" loading="lazy" decoding="async" width="1080" height="2160"></div><figcaption>Çizimli dersler</figcaption></figure>
       <figure><div class="ph"><img src="img/15-sesli-rol-yapma.webp" alt="Kafede sipariş rol yapma senaryosu" loading="lazy" decoding="async" width="1080" height="2160"></div><figcaption>Sesli rol yapma</figcaption></figure>
-      <figure><div class="ph"><img src="img/09-kisa-hikaye.webp" alt="Dokununca çevrilen kısa hikâye" loading="lazy" decoding="async" width="1080" height="2160"></div><figcaption>Sesli hikâyeler</figcaption></figure>
-      <figure><div class="ph"><img src="img/18-gunluk-plan.webp" alt="Günlük plan kartı" loading="lazy" decoding="async" width="1080" height="2160"></div><figcaption>Günlük plan</figcaption></figure>
-      <figure><div class="ph"><img src="img/07-turizmde-rusca.webp" alt="Turizmde Rusça ders listesi" loading="lazy" decoding="async" width="1080" height="2160"></div><figcaption>Turizmde Rusça</figcaption></figure>
+      <figure><div class="ph"><img src="img/27-okuma-kosesi.webp" alt="Okuma Köşesi: kapaklı hikâyeler" loading="lazy" decoding="async" width="1080" height="2160"></div><figcaption>Okuma Köşesi</figcaption></figure>
+      <figure><div class="ph"><img src="img/25-harf-panosu.webp" alt="Harf Panosu: Я harfi, okunuşu, el yazısı ve örnek kelimesi" loading="lazy" decoding="async" width="1080" height="2160"></div><figcaption>Harf Panosu</figcaption></figure>
+      <figure><div class="ph"><img src="img/28-pratik.webp" alt="Pratik ekranı: günün oyunu ve kelime oyunları" loading="lazy" decoding="async" width="1080" height="2160"></div><figcaption>Oyunlarla pratik</figcaption></figure>
     </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Sesleri dinle</h2>
+    <p class="sub">Uygulamadaki kayıtlardan birkaçı. Dokun, dinle.</p>
+    <div class="voices">
+      <button type="button" class="v" data-src="ses/privet.m4a"><span class="pl" aria-hidden="true"><svg class="a" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="b" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span><span><b lang="ru">Приве́т! Как дела́?</b><small>Merhaba! Nasılsın?</small></span></button>
+      <button type="button" class="v" data-src="ses/chto-pit.m4a"><span class="pl" aria-hidden="true"><svg class="a" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="b" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span><span><b lang="ru">Здра́вствуйте! Что бу́дете пить?</b><small>Merhaba! Ne içersiniz?</small></span></button>
+      <button type="button" class="v" data-src="ses/skolko.m4a"><span class="pl" aria-hidden="true"><svg class="a" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="b" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span><span><b lang="ru">Ско́лько э́то сто́ит?</b><small>Bu ne kadar?</small></span></button>
+      <button type="button" class="v" data-src="ses/tishe-edesh.m4a"><span class="pl" aria-hidden="true"><svg class="a" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="b" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span><span><b lang="ru">Ти́ше е́дешь — да́льше бу́дешь.</b><small>Rus atasözü: Yavaş gidersen daha uzağa varırsın.</small></span></button>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>İşin için Rusça</h2>
+    <p class="sub">10 mesleki modül, her biri 8 ders. Her modülün ilk iki dersi ücretsiz.</p>
+    <ul class="mods">
+      <li><img src="img/modul/turizm.svg" alt="" loading="lazy" width="400" height="225"><div><h3>Turizm</h3><p>Karşılama, transfer, tur anlatımı</p></div></li>
+      <li><img src="img/modul/otel.svg" alt="" loading="lazy" width="400" height="225"><div><h3>Otel resepsiyonu</h3><p>Rezervasyon, giriş, oda sorunları</p></div></li>
+      <li><img src="img/modul/restoran.svg" alt="" loading="lazy" width="400" height="225"><div><h3>Restoran ve mutfak</h3><p>Menü, sipariş, alerji, hesap</p></div></li>
+      <li><img src="img/modul/magaza.svg" alt="" loading="lazy" width="400" height="225"><div><h3>Mağaza ve tekstil</h3><p>Beden, kumaş, pazarlık</p></div></li>
+      <li><img src="img/modul/saglik.svg" alt="" loading="lazy" width="400" height="225"><div><h3>Sağlık turizmi</h3><p>Hasta kaydı, muayene, bakım</p></div></li>
+      <li><img src="img/modul/guzellik.svg" alt="" loading="lazy" width="400" height="225"><div><h3>Güzellik ve kuaför</h3><p>Randevu, saç, renk, tırnak</p></div></li>
+      <li><img src="img/modul/emlak.svg" alt="" loading="lazy" width="400" height="225"><div><h3>Emlak</h3><p>Ev gösterme, kira, tapu</p></div></li>
+      <li><img src="img/modul/insaat.svg" alt="" loading="lazy" width="400" height="225"><div><h3>İnşaat</h3><p>Güvenlik, malzeme, ekip</p></div></li>
+      <li><img src="img/modul/lojistik.svg" alt="" loading="lazy" width="400" height="225"><div><h3>Ticaret ve lojistik</h3><p>Sipariş, gümrük, depo</p></div></li>
+      <li><img src="img/modul/is.svg" alt="" loading="lazy" width="400" height="225"><div><h3>İş yazışmaları</h3><p>E-posta, teklif, mesaj</p></div></li>
+    </ul>
   </div>
 </section>
 
@@ -163,17 +217,18 @@ footer .row { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center
           <li>Hikâyeler, okuma metinleri, rol yapma</li>
           <li>Sözlük, çekim aracı, cep gramer, kelime oyunları</li>
           <li>Seviye testi ve seviye sınavları</li>
-          <li>TRKİ A1–A2 denemeleri, Türklere Özel Tuzaklar</li>
+          <li>TRKİ A1–A2 denemeleri, Türklere Özel Tuzaklar, İstisnalar</li>
         </ul>
       </div>
       <div class="p">
         <span class="tag paid">Tek seferlik ödeme</span>
         <h3>Ek modüller</h3>
         <ul>
-          <li>Turizmde Rusça · Sağlık Turizminde Rusça · İş Yazışmalarında Rusça</li>
+          <li>10 mesleki modül: tek tek ya da paket hâlinde</li>
           <li>TRKİ B1–B2 deneme sınavları</li>
           <li>YDS Rusça hazırlık</li>
-          <li>Her modülün ilk dersleri ücretsiz; önce dene, sonra karar ver</li>
+          <li>Hepsi Bir Arada: bütün ek modüller tek pakette</li>
+          <li>Her mesleki modülün ilk iki dersi ücretsiz; önce dene, sonra karar ver</li>
         </ul>
       </div>
     </div>
@@ -195,8 +250,23 @@ footer .row { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center
 <footer>
   <div class="wrap row">
     <span>© 2026 RusçApp™</span>
-    <span><a href="https://rizikoantant-coder.github.io/ruscapp-privacy/">Gizlilik politikası</a> · <a href="mailto:hasan06sasmaz@gmail.com">İletişim</a></span>
+    <span><a href="https://rizikoantant-coder.github.io/ruscapp-privacy/">Gizlilik politikası</a> · <a href="https://www.instagram.com/ruscapp_rusca/">Instagram</a> · <a href="mailto:ruscappiletisim@gmail.com">İletişim</a></span>
   </div>
 </footer>
+<script>
+(function () {
+  var au = new Audio(), on = null;
+  function stop() { if (on) { on.classList.remove("on"); on = null; } }
+  au.addEventListener("ended", stop);
+  document.querySelectorAll(".v").forEach(function (b) {
+    b.addEventListener("click", function () {
+      if (on === b) { au.pause(); stop(); return; }
+      stop(); on = b; b.classList.add("on");
+      au.src = b.dataset.src;
+      au.play().catch(function () { if (on === b) stop(); });
+    });
+  });
+})();
+</script>
 </body>
 </html>
