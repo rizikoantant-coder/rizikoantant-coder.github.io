@@ -11,20 +11,20 @@
 <meta property="og:image" content="https://rizikoantant-coder.github.io/img/og.jpg">
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#4c1d95">
+<meta name="theme-color" content="#1e3a8a">
 <link rel="icon" href="img/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg: #f6efe4; --card: #ffffff; --ink: #1e1b4b; --muted: #5b5675; --line: #e7dfd2;
-  --brand: #6d28d9; --brand-d: #4c1d95; --accent: #fde68a; --ok: #166534; --ok-bg: #dcfce7;
+  --bg: #f3f6fc; --card: #ffffff; --ink: #1e1b4b; --muted: #525b75; --line: #dbe3f0;
+  --brand: #1d4ed8; --brand-d: #1e3a8a; --accent: #fde68a; --ok: #166534; --ok-bg: #dcfce7;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0f1424; --card: #171d33; --ink: #f5f3ff; --muted: #b8b3d6; --line: #262d4a;
-    --brand: #a78bfa; --ok: #86efac; --ok-bg: #14301f;
+    --bg: #0f1424; --card: #171d33; --ink: #eff6ff; --muted: #b3bdd6; --line: #262d4a;
+    --brand: #60a5fa; --ok: #86efac; --ok-bg: #14301f;
   }
 }
 * { box-sizing: border-box; }
@@ -37,19 +37,19 @@ h2 { font-size: clamp(26px, 4vw, 36px); font-weight: 900; }
 section { padding: 56px 0; }
 
 /* Üst alan */
-.hero { background: linear-gradient(150deg, #3b0f7a, #6d28d9 70%, #8b5cf6); color: #fff; position: relative; overflow: hidden; }
+.hero { background: linear-gradient(150deg, #172554, #1d4ed8 70%, #3b82f6); color: #fff; position: relative; overflow: hidden; }
 .hero::before { content: "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ"; position: absolute; inset: 0; font: 900 110px/1 Rubik, sans-serif; letter-spacing: 14px; color: rgba(255,255,255,.05); word-break: break-all; pointer-events: none; }
 .hero .wrap { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; gap: 32px; align-items: center; padding-top: 28px; padding-bottom: 0; }
 .brand { display: flex; align-items: center; gap: 12px; font-weight: 900; font-size: 22px; }
 .brand img { width: 44px; height: 44px; border-radius: 12px; }
 .hero h1 { font-size: clamp(38px, 6vw, 62px); font-weight: 900; margin-top: 40px; }
-.hero p.lead { font-size: clamp(18px, 2.2vw, 21px); color: #ede9fe; margin: 16px 0 0; max-width: 560px; }
+.hero p.lead { font-size: clamp(18px, 2.2vw, 21px); color: #dbeafe; margin: 16px 0 0; max-width: 560px; }
 .pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
-.pills li { background: var(--accent); color: #3b0f7a; font-weight: 900; font-size: 15px; border-radius: 10px; padding: 6px 12px; }
-.cta { display: inline-flex; align-items: center; gap: 10px; margin: 28px 0 8px; background: #fff; color: #3b0f7a; text-decoration: none; font-weight: 900; font-size: 18px; padding: 14px 22px; border-radius: 16px; box-shadow: 0 12px 30px rgba(0,0,0,.25); }
+.pills li { background: var(--accent); color: #1e3a8a; font-weight: 900; font-size: 15px; border-radius: 10px; padding: 6px 12px; }
+.cta { display: inline-flex; align-items: center; gap: 10px; margin: 28px 0 8px; background: #fff; color: #1e3a8a; text-decoration: none; font-weight: 900; font-size: 18px; padding: 14px 22px; border-radius: 16px; box-shadow: 0 12px 30px rgba(0,0,0,.25); }
 .cta svg { width: 24px; height: 24px; }
-.cta-note { font-size: 14px; color: #ddd6fe; margin: 0 0 48px; }
-.hero .phone { align-self: end; justify-self: center; width: min(320px, 100%); border-radius: 36px 36px 0 0; padding: 10px 10px 0; background: #14102a; box-shadow: 0 -10px 60px rgba(0,0,0,.35); }
+.cta-note { font-size: 14px; color: #bfdbfe; margin: 0 0 48px; }
+.hero .phone { align-self: end; justify-self: center; width: min(320px, 100%); border-radius: 36px 36px 0 0; padding: 10px 10px 0; background: #0b1220; box-shadow: 0 -10px 60px rgba(0,0,0,.35); }
 .hero .phone { max-height: 560px; overflow: hidden; }
 .hero .phone img { display: block; width: 100%; height: auto; border-radius: 28px 28px 0 0; }
 
@@ -64,14 +64,14 @@ section { padding: 56px 0; }
 /* Ekran görüntüleri */
 .shots { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; padding: 24px 2px 12px; margin-top: 4px; }
 .shots figure { margin: 0; min-width: 0; }
-.shots .ph { position: relative; padding: 7px; border-radius: 26px; background: #14102a; box-shadow: 0 14px 30px rgba(30, 27, 75, .25); }
-.shots img { width: 100%; height: auto; aspect-ratio: 1 / 2; border-radius: 20px; display: block; background: #14102a; }
+.shots .ph { position: relative; padding: 7px; border-radius: 26px; background: #0b1220; box-shadow: 0 14px 30px rgba(30, 27, 75, .25); }
+.shots img { width: 100%; height: auto; aspect-ratio: 1 / 2; border-radius: 20px; display: block; background: #0b1220; }
 .shots figcaption { font-size: 14px; font-weight: 700; text-align: center; margin-top: 8px; color: var(--muted); }
 
 /* Sesler */
 .voices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 28px; }
 .v { display: flex; align-items: center; gap: 16px; width: 100%; text-align: left; font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 14px 16px; cursor: pointer; }
-.v .pl { flex: 0 0 48px; height: 48px; border-radius: 50%; background: #6d28d9; display: grid; place-items: center; }
+.v .pl { flex: 0 0 48px; height: 48px; border-radius: 50%; background: #1d4ed8; display: grid; place-items: center; }
 .v .pl svg { width: 20px; height: 20px; fill: #fff; }
 .v .pl .b { display: none; }
 .v.on { border-color: var(--brand); }
@@ -94,7 +94,7 @@ section { padding: 56px 0; }
 .p { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 22px; }
 .p h3 { font-size: 21px; font-weight: 900; }
 .p .tag { display: inline-block; font-size: 13px; font-weight: 900; border-radius: 99px; padding: 3px 10px; margin-bottom: 10px; background: var(--ok-bg); color: var(--ok); }
-.p .tag.paid { background: #ede9fe; color: #5b21b6; }
+.p .tag.paid { background: #dbeafe; color: #1e40af; }
 .p ul { margin: 12px 0 0; padding-left: 20px; color: var(--muted); }
 .p li { margin: 4px 0; }
 
