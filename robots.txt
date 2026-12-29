@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rizikoantant-coder.github.io/sitemap.xml

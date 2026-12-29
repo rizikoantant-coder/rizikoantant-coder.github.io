@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YDS Rusça nasıl çalışılır? Sınav yapısı ve örnek sorular | RusçApp</title>
+<meta name="description" content="YDS Rusça sınavının yapısı: 80 soru, 180 dakika, 10 soru tipi. Çözümlü özgün örnek sorular, çalışma sırası ve puan hesabı.">
+<link rel="canonical" href="https://rizikoantant-coder.github.io/yds-rusca/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="YDS Rusça nasıl çalışılır?">
+<meta property="og:description" content="Sınavın yapısı, çözümlü özgün örnek sorular ve çalışma sırası.">
+<meta property="og:url" content="https://rizikoantant-coder.github.io/yds-rusca/">
+<meta property="og:image" content="https://rizikoantant-coder.github.io/img/og.jpg">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1e3a8a">
+<link rel="icon" href="../img/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "YDS Rusçada kaç soru var, süre ne kadar?", "acceptedAnswer": {"@type": "Answer", "text": "80 çoktan seçmeli soru var ve süre 180 dakika. Soru başına ortalama 2 dakika 15 saniye düşer."}}, {"@type": "Question", "name": "Yanlış cevap puan götürür mü?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Yalnızca doğru cevaplar sayılır, puan 100 üzerinden hesaplanır. İptal edilen soru yoksa her doğru 1,25 puandır; bu yüzden boş soru bırakma."}}, {"@type": "Question", "name": "YDS puanı kaç yıl geçerli?", "acceptedAnswer": {"@type": "Answer", "text": "Kuruma göre değişir. ÖSYM kılavuzunda geçerlilik süresinin kurumların kendi mevzuatına bağlı olduğu, kamu personelinin yabancı dil tazminatında ise sınav tarihinden itibaren beş yıl olduğu yazar. Puanı kullanacağın kuruma sor."}}, {"@type": "Question", "name": "YDS'de dinleme ve konuşma var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Testte sözcük bilgisi, dil bilgisi, çeviri ve okuduğunu anlama soruları bulunur."}}, {"@type": "Question", "name": "RusçApp'teki sorular gerçek YDS soruları mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Hepsi RusçApp için yazılmış özgün çalışma sorularıdır; gerçek, çıkmış ya da sınavda çıkması kesin sorular değildir. RusçApp'in ÖSYM ile bağlantısı yoktur."}}]}</script>
+<style>
+:root {
+  --bg: #f3f6fc; --card: #ffffff; --ink: #1e1b4b; --muted: #525b75; --line: #dbe3f0;
+  --brand: #1d4ed8; --brand-d: #1e3a8a; --accent: #fde68a; --ok: #166534; --ok-bg: #dcfce7;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1424; --card: #171d33; --ink: #eff6ff; --muted: #b3bdd6; --line: #262d4a;
+    --brand: #60a5fa; --ok: #86efac; --ok-bg: #14301f;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 500 17px/1.6 Rubik, system-ui, -apple-system, "Segoe UI", sans-serif; }
+a { color: var(--brand); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+h1, h2 { line-height: 1.12; margin: 0; letter-spacing: -.01em; font-weight: 900; }
+h2 { font-size: clamp(25px, 4vw, 32px); margin-top: 52px; }
+p { margin: 12px 0 0; }
+.hero { background: linear-gradient(150deg, #172554, #1d4ed8 70%, #3b82f6); color: #fff; padding: 24px 0 44px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 900; font-size: 20px; min-height: 44px; }
+.brand img { width: 40px; height: 40px; border-radius: 11px; }
+h1 { font-size: clamp(36px, 7vw, 54px); margin-top: 28px; }
+.hero p { font-size: 19px; color: #dbeafe; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
+.facts li { background: rgba(255,255,255,.12); border-radius: 16px; padding: 12px 14px; font-size: 15px; line-height: 1.3; }
+.facts b { display: block; font-size: 26px; font-weight: 900; }
+.tbl { overflow-x: auto; margin-top: 18px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; }
+table { border-collapse: collapse; width: 100%; font-size: 15.5px; line-height: 1.4; }
+th, td { text-align: left; padding: 11px 14px; border-top: 1px solid var(--line); vertical-align: top; }
+thead th { border-top: 0; color: var(--muted); font-size: 14px; }
+td:nth-child(2), td:nth-child(3) { white-space: nowrap; }
+ol.adim { list-style: none; margin: 18px 0 0; padding: 0; counter-reset: a; }
+ol.adim li { counter-increment: a; position: relative; padding: 0 0 18px 52px; }
+ol.adim li::before { content: counter(a); position: absolute; left: 0; top: 0; width: 36px; height: 36px; border-radius: 12px; background: #1d4ed8; color: #fff; font-weight: 900; display: grid; place-items: center; }
+ol.adim b { display: block; font-weight: 900; font-size: 18px; }
+.q { margin: 18px 0 0; padding: 18px; border: 1px solid var(--line); border-radius: 20px; background: var(--card); min-width: 0; }
+.q legend { float: left; width: 100%; padding: 0 0 12px; font-size: 19px; font-weight: 700; line-height: 1.4; }
+.q legend small { display: block; color: var(--muted); font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+.q button { clear: both; display: flex; gap: 12px; align-items: flex-start; width: 100%; min-height: 46px; margin-top: 8px; padding: 10px 14px; text-align: left; font: inherit; line-height: 1.4; color: inherit; background: none; border: 1.5px solid var(--line); border-radius: 14px; cursor: pointer; }
+.q button:disabled { cursor: default; }
+.q i { font-style: normal; font-weight: 900; color: var(--muted); }
+.q .ok { border-color: #16a34a; background: var(--ok-bg); color: var(--ok); }
+.q .no { border-color: #dc2626; }
+.why { font-size: 16px; }
+.app { display: grid; grid-template-columns: 1fr 240px; gap: 28px; align-items: center; margin-top: 52px; padding: 28px 28px 0; border-radius: 28px; background: linear-gradient(150deg, #172554, #1d4ed8); color: #fff; }
+.app h2 { margin: 0; }
+.app ul { margin: 14px 0 0; padding-left: 20px; color: #dbeafe; }
+.app img { display: block; width: 100%; height: auto; border-radius: 26px 26px 0 0; border: 8px solid #0b1220; border-bottom: 0; }
+.app small { display: block; color: #bfdbfe; margin: 10px 0 28px; }
+.cta { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; background: #fff; color: #1e3a8a; text-decoration: none; font-weight: 900; font-size: 18px; padding: 14px 22px; border-radius: 16px; }
+.cta svg { width: 24px; height: 24px; flex: none; }
+details { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 0 18px; margin-top: 10px; }
+summary { cursor: pointer; font-weight: 700; padding: 14px 0; min-height: 44px; }
+details p { margin: 0 0 16px; color: var(--muted); }
+.not { color: var(--muted); font-size: 15px; }
+:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+footer { margin-top: 52px; padding: 28px 0 44px; color: var(--muted); font-size: 15px; border-top: 1px solid var(--line); }
+@media (max-width: 640px) {
+  .facts { grid-template-columns: 1fr 1fr; }
+  .app { grid-template-columns: 1fr; padding: 24px 20px 0; }
+  .app img { width: 220px; margin: 0 auto; }
+  th, td { padding: 10px; }
+  .tbl td:nth-child(2), .tbl th:nth-child(2):not([scope=row]) { display: none; }
+}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <a class="brand" href="../"><img src="../img/icon-192.png" alt="" width="40" height="40">RusçApp</a>
+  <h1>YDS Rusça nasıl çalışılır?</h1>
+  <p>Sınavda ne soruluyor, hangi bölümden başlamalı, süre nasıl yetişir? Aşağıda sınavın yapısı, bir çalışma sırası ve hemen çözebileceğin dört örnek soru var.</p>
+  <ul class="facts"><li><b>80</b>soru</li><li><b>180</b>dakika</li><li><b>10</b>soru tipi</li><li><b>1,25</b>puan, her doğru</li></ul>
+</div></header>
+<main class="wrap">
+  <h2>Sınavın yapısı</h2>
+  <p>YDS Rusça çoktan seçmeli bir testtir; dinleme, konuşma ve yazma bölümü yoktur. Yanlış cevap puan götürmez. Soruların 20'si okuma parçalarından gelir: sınavın dörtte biri.</p>
+  <div class="tbl"><table><thead><tr><th>Bölüm</th><th>Sıra</th><th>Soru</th><th>Ne ister?</th></tr></thead><tbody><tr><th scope="row">Kelime</th><td>1–6</td><td>6</td><td>Boşluğa uyan kelime; fiil ve isim kalıplarını bilmek işe yarar</td></tr><tr><th scope="row">Dilbilgisi</th><td>7–16</td><td>10</td><td>Edatlar, hâl ekleri, ortaçlar, zarf-fiiller, bağlaçlar</td></tr><tr><th scope="row">Boşluklu metin</th><td>17–26</td><td>10</td><td>Kısa metinlerdeki numaralı boşluklar</td></tr><tr><th scope="row">Cümle tamamlama</th><td>27–36</td><td>10</td><td>Verilen yarıya hem anlamca hem dilbilgisince uyan parça</td></tr><tr><th scope="row">Çeviri</th><td>37–42</td><td>6</td><td>Rusçadan Türkçeye ve Türkçeden Rusçaya en yakın çeviri</td></tr><tr><th scope="row">Okuma parçaları</th><td>43–62</td><td>20</td><td>Beş metin, her birinde dört soru</td></tr><tr><th scope="row">Diyalog tamamlama</th><td>63–67</td><td>5</td><td>Konuşmadaki eksik söz</td></tr><tr><th scope="row">Yakın anlam</th><td>68–71</td><td>4</td><td>Verilen cümleyle aynı anlama gelen cümle</td></tr><tr><th scope="row">Paragraf tamamlama</th><td>72–75</td><td>4</td><td>Paragraftan çıkarılmış cümle</td></tr><tr><th scope="row">Anlam bütünlüğü</th><td>76–80</td><td>5</td><td>Paragrafın akışını bozan cümle</td></tr></tbody></table></div>
+  <p class="not">Dağılım, daha önce yayımlanan kitapçıklardaki düzendir ve değişebilir. Başvuru günleri ve kurallar için <a href="https://www.osym.gov.tr" rel="noopener">ÖSYM'nin</a> güncel kılavuzuna bak.</p>
+  <h2>Hangi sırayla çalışmalı?</h2>
+  <ol class="adim">
+    <li><b>Önce süreli bir deneme çöz</b>Nereden başlayacağını tahminin değil, yanlışların göstersin. Hangi soru tipinde puan kaybettiğini not al.</li>
+    <li><b>Kelimeyi kalıbıyla öğren</b>Tek başına <span lang="ru">влияние</span> yerine <span lang="ru">оказать влияние на</span> ezberle. Bu bilgi kelime, dilbilgisi ve boşluklu metin sorularında birden işe yarar.</li>
+    <li><b>Dilbilgisinde sık çıkanlara odaklan</b>Fiillerin istediği edat ve hâl, ortaçlar, zarf-fiiller ve bağlaçlar. Bunlar okuma parçalarındaki uzun cümleleri çözmeni de kolaylaştırır.</li>
+    <li><b>Her gün bir metin oku</b>Önce soruları, sonra metni oku. Bilmediğin her kelimede durma; cevabın geçtiği cümleyi bulmaya çalış.</li>
+    <li><b>Son haftalarda süreyle çalış</b>Soru başına ortalama 2 dakika 15 saniyen var. Kelime ve dilbilgisinde hızlan, kazandığın zamanı okumaya bırak. Takıldığın soruyu işaretleyip geç.</li>
+  </ol>
+  <h2>Dört örnek soru</h2>
+  <p>Bir şıkka dokun, doğru cevabı ve nedenini gör.</p>
+    <fieldset class="q" data-a="2"><legend><small>1. örnek · Kelime</small><span lang="ru">Исследователи обратили ---- на необычное поведение птиц.</span></legend>
+      <button type="button"><i>A</i><span lang="ru">мнение</span></button><button type="button"><i>B</i><span lang="ru">интерес</span></button><button type="button"><i>C</i><span lang="ru">внимание</span></button><button type="button"><i>D</i><span lang="ru">мысль</span></button><button type="button"><i>E</i><span lang="ru">заботу</span></button>
+      <p class="why" hidden aria-live="polite"><b class="res"></b> <b lang="ru">Обратить внимание на</b> kalıbı “dikkatini bir şeye çevirmek” demek. YDS kelime sorularında tek kelimeyi değil, yanındaki fiili ve edatı da ezberlemek kazandırır.</p></fieldset>
+    <fieldset class="q" data-a="1"><legend><small>2. örnek · Dilbilgisi</small><span lang="ru">Статья, ---- в журнале, вызвала много споров.</span></legend>
+      <button type="button"><i>A</i><span lang="ru">опубликовавшая</span></button><button type="button"><i>B</i><span lang="ru">опубликованная</span></button><button type="button"><i>C</i><span lang="ru">опубликовав</span></button><button type="button"><i>D</i><span lang="ru">опубликующая</span></button><button type="button"><i>E</i><span lang="ru">публикуя</span></button>
+      <p class="why" hidden aria-live="polite"><b class="res"></b> Makale kendini yayımlamaz, yayımlanır: edilgen ortaç gerekir. <b lang="ru">Статья</b> dişil olduğu için <b lang="ru">опубликованная</b>.</p></fieldset>
+    <fieldset class="q" data-a="0"><legend><small>3. örnek · Çeviri</small><span lang="ru">Музей будет закрыт на реконструкцию не менее двух лет.</span></legend>
+      <button type="button"><i>A</i><span>Müze en az iki yıl boyunca yenileme nedeniyle kapalı olacak.</span></button><button type="button"><i>B</i><span>Müze iki yıldan kısa bir süre yenilemede kalacak.</span></button><button type="button"><i>C</i><span>Müze iki yıl önce yenileme için kapatıldı.</span></button><button type="button"><i>D</i><span>Müzenin yenilemesi iki yılda tamamlandı.</span></button><button type="button"><i>E</i><span>Müze en fazla iki yıl kapalı kalacak.</span></button>
+      <p class="why" hidden aria-live="polite"><b class="res"></b> <b lang="ru">Не менее</b> “en az” demek. “En fazla” diyen şık, ölçü bildiren sözleri hızlı okuyanlar için konur.</p></fieldset>
+    <fieldset class="q" data-a="1"><legend><small>4. örnek · Anlamca en yakın cümle</small><span lang="ru">Кроме Анны, никто не решил последнюю задачу.</span></legend>
+      <button type="button"><i>A</i><span lang="ru">Анна не смогла решить последнюю задачу.</span></button><button type="button"><i>B</i><span lang="ru">Последнюю задачу решила только Анна.</span></button><button type="button"><i>C</i><span lang="ru">Все, включая Анну, решили последнюю задачу.</span></button><button type="button"><i>D</i><span lang="ru">Последнюю задачу не решил никто.</span></button><button type="button"><i>E</i><span lang="ru">Анна решила все задачи, кроме последней.</span></button>
+      <p class="why" hidden aria-live="polite"><b class="res"></b> “Anna dışında kimse çözmedi” ile “yalnızca Anna çözdü” aynı anlama gelir. Son şık aynı kelimeleri kullanır ama anlamı tersine çevirir.</p></fieldset>
+  <p class="not">Sorular RusçApp için yazılmış özgün çalışma sorularıdır; gerçek, çıkmış ya da sınavda çıkması kesin sorular değildir.</p>
+  <section class="app"><div>
+    <h2>RusçApp ile YDS Rusça</h2>
+    <ul><li>10 soru tipinin her biri için Türkçe anlatımlı ders</li><li>Gerçek sınavın sırasıyla 80 soruluk süreli denemeler</li><li>Her sorunun açıklaması, sesli sınav kelimeleri</li><li>Yanlış defteri: bilemediğin soru yeniden gelir</li></ul>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.ruscapp.app" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-.9.6-1.2z"/><path fill="#fbbc04" d="m17 8.4-3.6 3.6L17 15.6l4.1-2.3c1.1-.6 1.1-2.1 0-2.7z"/><path fill="#4285f4" d="M3.6 22.2 13.4 12l3.6 3.6-11.6 6.6c-.6.3-1.3.3-1.8 0z"/><path fill="#ea4335" d="M3.6 1.8c.5-.3 1.2-.3 1.8 0L17 8.4 13.4 12z"/></svg> Google Play'den indir</a><small>İlk iki ders ücretsiz; devamı tek seferlik ödeme, abonelik yok.</small></div>
+    <img src="../img/35-yds-soru.webp" alt="RusçApp'te cevaplanmış bir YDS sorusu ve açıklaması" width="540" height="1080" loading="lazy">
+  </section>
+  <h2>Sık sorulanlar</h2>
+  <details><summary>YDS Rusçada kaç soru var, süre ne kadar?</summary><p>80 çoktan seçmeli soru var ve süre 180 dakika. Soru başına ortalama 2 dakika 15 saniye düşer.</p></details><details><summary>Yanlış cevap puan götürür mü?</summary><p>Hayır. Yalnızca doğru cevaplar sayılır, puan 100 üzerinden hesaplanır. İptal edilen soru yoksa her doğru 1,25 puandır; bu yüzden boş soru bırakma.</p></details><details><summary>YDS puanı kaç yıl geçerli?</summary><p>Kuruma göre değişir. ÖSYM kılavuzunda geçerlilik süresinin kurumların kendi mevzuatına bağlı olduğu, kamu personelinin yabancı dil tazminatında ise sınav tarihinden itibaren beş yıl olduğu yazar. Puanı kullanacağın kuruma sor.</p></details><details><summary>YDS'de dinleme ve konuşma var mı?</summary><p>Hayır. Testte sözcük bilgisi, dil bilgisi, çeviri ve okuduğunu anlama soruları bulunur.</p></details><details><summary>RusçApp'teki sorular gerçek YDS soruları mı?</summary><p>Hayır. Hepsi RusçApp için yazılmış özgün çalışma sorularıdır; gerçek, çıkmış ya da sınavda çıkması kesin sorular değildir. RusçApp'in ÖSYM ile bağlantısı yoktur.</p></details>
+</main>
+<footer><div class="wrap">© 2026 RusçApp™ · RusçApp'in ÖSYM ile bağlantısı yoktur.<br><a href="../">Ana sayfa</a> · <a href="https://rizikoantant-coder.github.io/ruscapp-privacy/">Gizlilik politikası</a> · <a href="mailto:ruscappiletisim@gmail.com">İletişim</a></div></footer>
+<script>
+document.querySelectorAll(".q").forEach(function (f) {
+  var b = [].slice.call(f.querySelectorAll("button")), a = +f.dataset.a;
+  b.forEach(function (x, i) {
+    x.addEventListener("click", function () {
+      b.forEach(function (y) { y.disabled = true; });
+      b[a].classList.add("ok"); if (i !== a) x.classList.add("no");
+      f.querySelector(".res").textContent = i === a ? "Doğru." : "Doğru cevap " + "ABCDE"[a] + ".";
+      f.querySelector(".why").hidden = false;
+    });
+  });
+});
+</script>
+</body>
+</html>
